@@ -2,5 +2,5 @@
     "silhouette_score": 0.19551971538662544,
     "davies_bouldin_index": 1.8026287338953009,
     "calinski_harabasz_score": 483.0577346316604,
-    "inertia": 8984.546244097455
+    "inertia": 8984.546244097462
 }
