@@ -1,0 +1,9 @@
+name: SMSML_KMeans_CI
+
+entry_points:
+  main:
+    parameters:
+      data_path: {type: str, default: data/data_clustering_preprocessing.csv}
+      n_clusters: {type: int, default: 2}
+      random_state: {type: int, default: 42}
+    command: "python train.py --data-path {data_path} --n-clusters {n_clusters} --random-state {random_state}"
